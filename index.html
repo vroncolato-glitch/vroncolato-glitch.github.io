@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="InnovaLAB Workspace: gestione locale di progetti tecnici e librerie, con sincronizzazione verso gli account Google Drive autorizzati dall'utente.">
+  <meta name="theme-color" content="#18374d">
+  <title>InnovaLAB Workspace</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="header">
+    <div class="wrap topbar">
+      <a class="brand" href="index.html" aria-label="InnovaLAB Workspace, pagina iniziale"><span class="monogram" aria-hidden="true">IL</span><span>INNOVALAB<small>WORKSPACE</small></span></a>
+      <nav aria-label="Navigazione principale"><a href="#funzioni">Funzioni</a><a href="privacy.html">Privacy</a><a href="mailto:v.roncolato@gmail.com">Contatti</a></nav>
+    </div>
+  </header>
+  <main id="contenuto">
+    <section class="hero wrap">
+      <p class="eyebrow">Progetti tecnici · Librerie · Google Drive</p>
+      <h1>InnovaLAB Workspace</h1>
+      <p class="lead">Un workspace locale per organizzare i tuoi progetti e mantenere le copie sui tuoi account Google Drive.</p>
+      <p class="intro">InnovaLAB Workspace è un'applicazione per uso personale e per un gruppo limitato di utenti autorizzati. Gestisce cartelle di progetti tecnici, librerie e documentazione, comprese quelle utilizzate con Altium e KiCad.</p>
+      <a class="button" href="privacy.html">Come vengono utilizzati i dati <span aria-hidden="true">↗</span></a>
+    </section>
+    <section class="wrap section" id="funzioni" aria-labelledby="funzioni-titolo">
+      <h2 id="funzioni-titolo">Come funziona</h2>
+      <div class="cards">
+        <article class="card"><span class="number" aria-hidden="true">01</span><h3>Lavoro sul tuo computer</h3><p>Il programma gira in un container Docker e si controlla dal browser del computer. I file di lavoro rimangono nel workspace locale sull’SSD esterno configurato.</p></article>
+        <article class="card"><span class="number" aria-hidden="true">02</span><h3>Copie sui Drive autorizzati</h3><p>Gli account Google sono collegati singolarmente tramite consenso OAuth. Le categorie configurate determinano quali cartelle vengono sincronizzate e su quale account vengono conservate.</p></article>
+        <article class="card"><span class="number" aria-hidden="true">03</span><h3>Verifica e controllo</h3><p>L'applicazione confronta i file, controlla lo spazio disponibile e registra le operazioni. I conflitti richiedono una decisione dell'utente; la sincronizzazione automatica può essere sospesa.</p></article>
+      </div>
+    </section>
+    <section class="wrap section narrow" aria-labelledby="google-titolo">
+      <p class="eyebrow">Accesso ai dati</p>
+      <h2 id="google-titolo">Perché viene richiesto l'accesso a Google Drive</h2>
+      <p>L'accesso consente di elencare cartelle e file, leggere i metadati, verificare le copie e trasferire i contenuti tra il workspace locale e gli account autorizzati. Il programma consulta anche le informazioni sullo spazio disponibile per distribuire i progetti tra gli account configurati.</p>
+      <p>Il permesso Drive richiesto può consentire l'accesso a tutti i file dell'account, compresi quelli già esistenti, e operazioni di modifica o eliminazione. Le cartelle su cui il programma lavora sono definite nella sua configurazione. Le cancellazioni gestite dal manager richiedono un intervento esplicito dell'utente.</p>
+      <p>Il consenso si concede nelle pagine di Google. Può essere revocato dalle impostazioni dell'account Google. La <a href="privacy.html">pagina privacy</a> descrive accesso, utilizzo, conservazione e condivisione dei dati.</p>
+    </section>
+    <section class="wrap section">
+      <div class="note"><h2>Questo sito e l'applicazione</h2><p>Questo sito contiene le informazioni pubbliche sul progetto e sulla privacy. L'interfaccia operativa si apre sul computer su cui è installato InnovaLAB Workspace. L'accesso a queste pagine non collega un account Google e non avvia trasferimenti di file.</p></div>
+    </section>
+  </main>
+  <footer class="wrap footer"><p>InnovaLAB Workspace · Referente: Vincenzo</p><p><a href="mailto:v.roncolato@gmail.com">v.roncolato@gmail.com</a><span aria-hidden="true"> · </span><a href="privacy.html">Privacy</a></p></footer>
+</body>
+</html>
